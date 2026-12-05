@@ -1,0 +1,141 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "SLM-1M1",
+   "name": "Meter Stand",
+   "catalogue": "METER STAND",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M11",
+   "name": "Spacer",
+   "catalogue": "SPACER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M12",
+   "name": "Quad Meter Enclosure",
+   "catalogue": "QUAD METER ENCLOSURE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M13",
+   "name": "Quad Meter Plexi Lens",
+   "catalogue": "QUAD METER PLEXI LENS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M14",
+   "name": "Quad Joiner Plate",
+   "catalogue": "QUAD JOINER PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M15",
+   "name": "Custom Standoff",
+   "catalogue": "CUSTOM STANDOFF",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M16",
+   "name": "Custom Standoff",
+   "catalogue": "CUSTOM STANDOFF",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M18",
+   "name": "Meter Enclosure",
+   "catalogue": "METER ENCLOSURE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M2",
+   "name": "Single Meter Enclosure",
+   "catalogue": "SINGLE METER ENCLOSURE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M20",
+   "name": "Dual Analog Meter Enclosure",
+   "catalogue": "DUAL ANALOG METER ENCLOSURE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M3",
+   "name": "Thumbscrew",
+   "catalogue": "THUMBSCREW",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M4",
+   "name": "Dual Meter Enclosure",
+   "catalogue": "DUAL METER ENCLOSURE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M5",
+   "name": "Dual Meter Plexi Lens",
+   "catalogue": "DUAL METER PLEXI LENS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M7",
+   "name": "Single Meter Plexi Lens",
+   "catalogue": "SINGLE METER PLEXI LENS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M8",
+   "name": "Single Joiner Plate",
+   "catalogue": "SINGLE JOINER PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM-1M9",
+   "name": "Dual Joiner Plate",
+   "catalogue": "DUAL JOINER PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "SLM1"
+  },
+  {
+   "part": "SLM8-1M9",
+   "name": "SLM8 LED PCB Spacer",
+   "catalogue": "SLM8 LED PCB SPACER",
+   "rohs": true,
+   "shop": "Metal Shop / SLM",
+   "product": "SLM8"
+  }
+ ]
+}
